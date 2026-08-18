@@ -1,0 +1,51 @@
+/* created in Google CoLab 
+
+Assignment: 
+Complete the following activities
+Write a Python Program to complete the following requirements
+A retail store wants to get a quote for changing their flooring. To keep it simple your program should do the following:
+Prompt the user to enter the name of their company
+Prompt the user to enter the square footage of their property
+Save the two inputs in variables
+Use the following table to provide a quote 
+  hardwood - $8.00 a sq ft
+  Carpet - $5.00 a sq ft
+  Vynl - $3.00 a sq ft
+The quote should contain:
+  a. From:  Name and address of your company
+  b. To: Addressed to the name of the company
+  c. Price for each type of flooring
+
+ Insert comments for each input and processing steps of your program. 
+
+This is a practice assignment, not for grade but you may submit it to the drop box "Practice Assignment" for feedback */
+
+# Get the name of the company requesting the flooring quote
+customer = input("What is the name of your company? ")
+
+# Get the square footage of the customer's property
+sqf = int(input("What is the square footage of your property? "))
+
+# Calculate the cost of hardwood flooring at $8 per square foot
+hw = sqf * 8
+
+# Calculate the cost of carpet flooring at $5 per square foot
+carpet = sqf * 5
+
+# Calculate the cost of vinyl flooring at $3 per square foot
+vinyl = sqf * 3
+
+# Display the quote information
+print()
+print("From: Jordyn Enrile")
+print("UWF Flooring")
+print("1000 University Circle")
+print()
+
+print("To:", customer)
+print()
+
+print("Price for each type of flooring:")
+print("Hardwood: $", hw)
+print("Carpet: $", carpet)
+print("Vinyl: $", vinyl)
